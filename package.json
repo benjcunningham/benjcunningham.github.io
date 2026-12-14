@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "cspell": "^5.20.0",
+    "cspell": "^10.7.0",
     "jscpd": "^3.4.5",
     "postcss-scss": "^4.0.9",
     "stylelint": "^17.16.0",
